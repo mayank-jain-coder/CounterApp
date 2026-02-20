@@ -11,3 +11,6 @@ A simple Jetpack Compose app that demonstrates state management with a counter.
 
 ## License
 MIT License
+
+## Link to download the application:-
+https://github.com/mayank-jain-coder/CounterApp/releases/download/v1.0.0/app-debug.apk
